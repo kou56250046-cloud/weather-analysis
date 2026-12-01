@@ -1,5 +1,3 @@
-{"v":1,"id":"forecast|2026-09-26T04:44:33+09:00","ts":"2026-09-26T04:44:33+09:00","job":"forecast","ok":true,"added":264,"errors":[],"durationMs":4859}
-{"v":1,"id":"jma-forecast|2026-09-26T04:44:35+09:00","ts":"2026-09-26T04:44:35+09:00","job":"jma-forecast","ok":true,"added":32,"errors":[],"durationMs":1486}
 {"v":1,"id":"observation|2026-09-26T04:44:38+09:00","ts":"2026-09-26T04:44:38+09:00","job":"observation","ok":true,"added":4,"errors":[],"durationMs":2935}
 {"v":1,"id":"derive|2026-09-26T04:45:18+09:00","ts":"2026-09-26T04:45:18+09:00","job":"derive","ok":true,"added":4,"errors":[],"durationMs":40688}
 {"v":1,"id":"forecast|2026-09-26T08:43:30+09:00","ts":"2026-09-26T08:43:30+09:00","job":"forecast","ok":true,"added":272,"errors":[],"durationMs":112160}
@@ -398,3 +396,5 @@
 {"v":1,"id":"jma-forecast|2026-12-01T15:24:25+09:00","ts":"2026-12-01T15:24:25+09:00","job":"jma-forecast","ok":true,"added":32,"errors":[],"durationMs":1372}
 {"v":1,"id":"observation|2026-12-01T15:24:28+09:00","ts":"2026-12-01T15:24:28+09:00","job":"observation","ok":true,"added":4,"errors":[],"durationMs":2691}
 {"v":1,"id":"derive|2026-12-01T15:25:01+09:00","ts":"2026-12-01T15:25:01+09:00","job":"derive","ok":true,"added":4,"errors":[],"durationMs":33263}
+{"v":1,"id":"forecast|2026-12-01T18:39:51+09:00","ts":"2026-12-01T18:39:51+09:00","job":"forecast","ok":true,"added":280,"errors":[],"durationMs":55833}
+{"v":1,"id":"jma-forecast|2026-12-01T18:39:53+09:00","ts":"2026-12-01T18:39:53+09:00","job":"jma-forecast","ok":true,"added":32,"errors":[],"durationMs":1448}
