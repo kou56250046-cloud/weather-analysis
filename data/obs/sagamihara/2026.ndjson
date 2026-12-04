@@ -335,3 +335,4 @@
 {"v":1,"id":"sagamihara|2026-12-01","loc":"sagamihara","date":"2026-12-01","src":"etrn","station":"0366","tavg":10,"tmax":21,"tmin":1,"prcp":0,"prcpMax1h":0,"rh":68,"rhMin":24,"wind":1.7,"windMax":6,"gust":6.8,"sun":9.2,"snow":null}
 {"v":1,"id":"sagamihara|2026-12-02","loc":"sagamihara","date":"2026-12-02","src":"etrn","station":"0366","tavg":11.7,"tmax":18.8,"tmin":3.8,"prcp":0,"prcpMax1h":0,"rh":75,"rhMin":38,"wind":2.1,"windMax":5.1,"gust":7.3,"sun":7.3,"snow":null}
 {"v":1,"id":"sagamihara|2026-12-03","loc":"sagamihara","date":"2026-12-03","src":"etrn","station":"0366","tavg":12.2,"tmax":19.7,"tmin":6.3,"prcp":0,"prcpMax1h":0,"rh":82,"rhMin":59,"wind":2.3,"windMax":6.5,"gust":9.6,"sun":2.9,"snow":null}
+{"v":1,"id":"sagamihara|2026-12-04","loc":"sagamihara","date":"2026-12-04","src":"etrn","station":"0366","tavg":11.8,"tmax":17.2,"tmin":5.8,"prcp":0,"prcpMax1h":0,"rh":63,"rhMin":34,"wind":4.6,"windMax":12.6,"gust":21.7,"sun":9.1,"snow":null}
