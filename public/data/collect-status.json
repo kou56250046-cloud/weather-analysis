@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "ranAt": "2026-12-04T05:47:56+09:00",
+  "ranAt": "2026-12-04T19:28:31+09:00",
   "event": "schedule",
   "schedule": "0 21 * * *",
-  "runId": "47199731556",
+  "runId": "47316226675",
   "runAttempt": "1",
   "changedCount": 13,
   "changed": [
@@ -21,40 +21,20 @@
     " M data/jma-fcst/sagamihara/2026-12.ndjson",
     " M data/jma-fcst/setagaya/2026-12.ndjson"
   ],
-  "headSha": "c4a1a9b",
+  "headSha": "f6b022c",
   "mtimes": {
-    "public/data/meta.json": "2026-12-03T20:47:50.811Z",
-    "public/data/forecast-setagaya.json": "2026-12-03T20:47:50.802Z",
-    "public/data/hourly-setagaya.json": "2026-12-03T20:47:50.811Z",
-    "data/collect-log.ndjson": "2026-12-03T20:47:56.289Z"
+    "public/data/meta.json": "2026-12-04T10:28:25.849Z",
+    "public/data/forecast-setagaya.json": "2026-12-04T10:28:25.840Z",
+    "public/data/hourly-setagaya.json": "2026-12-04T10:28:25.849Z",
+    "data/collect-log.ndjson": "2026-12-04T10:28:31.020Z"
   },
   "lastCollect": {
+    "forecast": "2026-12-04T19:28:29+09:00",
+    "jma-forecast": "2026-12-04T19:28:31+09:00",
     "observation": "2026-12-04T02:41:56+09:00",
-    "derive": "2026-12-04T02:42:34+09:00",
-    "forecast": "2026-12-04T05:47:55+09:00",
-    "jma-forecast": "2026-12-04T05:47:56+09:00"
+    "derive": "2026-12-04T02:42:34+09:00"
   },
   "recentLog": [
-    {
-      "v": 1,
-      "id": "forecast|2026-12-03T01:30:55+09:00",
-      "ts": "2026-12-03T01:30:55+09:00",
-      "job": "forecast",
-      "ok": true,
-      "added": 256,
-      "errors": [],
-      "durationMs": 3585
-    },
-    {
-      "v": 1,
-      "id": "jma-forecast|2026-12-03T01:30:56+09:00",
-      "ts": "2026-12-03T01:30:56+09:00",
-      "job": "jma-forecast",
-      "ok": true,
-      "added": 0,
-      "errors": [],
-      "durationMs": 1021
-    },
     {
       "v": 1,
       "id": "forecast|2026-12-04T02:41:52+09:00",
@@ -114,6 +94,26 @@
       "added": 8,
       "errors": [],
       "durationMs": 1029
+    },
+    {
+      "v": 1,
+      "id": "forecast|2026-12-04T19:28:29+09:00",
+      "ts": "2026-12-04T19:28:29+09:00",
+      "job": "forecast",
+      "ok": true,
+      "added": 280,
+      "errors": [],
+      "durationMs": 3431
+    },
+    {
+      "v": 1,
+      "id": "jma-forecast|2026-12-04T19:28:31+09:00",
+      "ts": "2026-12-04T19:28:31+09:00",
+      "job": "jma-forecast",
+      "ok": true,
+      "added": 32,
+      "errors": [],
+      "durationMs": 1124
     }
   ]
 }
