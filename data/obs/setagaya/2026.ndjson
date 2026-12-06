@@ -337,3 +337,4 @@
 {"v":1,"id":"setagaya|2026-12-03","loc":"setagaya","date":"2026-12-03","src":"etrn","station":"47662","tavg":14.6,"tmax":19.3,"tmin":9.9,"prcp":0,"prcpMax1h":0,"rh":76,"rhMin":59,"wind":2.1,"windMax":5.7,"gust":10.3,"sun":1.8,"snow":0}
 {"v":1,"id":"setagaya|2026-12-04","loc":"setagaya","date":"2026-12-04","src":"etrn","station":"47662","tavg":13.6,"tmax":17.9,"tmin":10.2,"prcp":0,"prcpMax1h":0,"rh":54,"rhMin":32,"wind":3.7,"windMax":6.9,"gust":15.9,"sun":8.3,"snow":0}
 {"v":1,"id":"setagaya|2026-12-05","loc":"setagaya","date":"2026-12-05","src":"etrn","station":"47662","tavg":12.2,"tmax":17.7,"tmin":7.1,"prcp":0,"prcpMax1h":0,"rh":65,"rhMin":42,"wind":1.5,"windMax":3.2,"gust":5.4,"sun":8.8,"snow":0}
+{"v":1,"id":"setagaya|2026-12-06","loc":"setagaya","date":"2026-12-06","src":"etrn","station":"47662","tavg":13.8,"tmax":21.7,"tmin":10.2,"prcp":0,"prcpMax1h":0,"rh":81,"rhMin":65,"wind":2,"windMax":7.3,"gust":14.8,"sun":0,"snow":0}

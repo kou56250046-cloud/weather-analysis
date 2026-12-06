@@ -337,3 +337,4 @@
 {"v":1,"id":"kawasaki|2026-12-03","loc":"kawasaki","date":"2026-12-03","src":"etrn","station":"47670","tavg":15.5,"tmax":19.5,"tmin":11.2,"prcp":0,"prcpMax1h":0,"rh":77,"rhMin":67,"wind":3.4,"windMax":8.8,"gust":14.6,"sun":1.8,"snow":0}
 {"v":1,"id":"kawasaki|2026-12-04","loc":"kawasaki","date":"2026-12-04","src":"etrn","station":"47670","tavg":13.9,"tmax":16.5,"tmin":11.5,"prcp":0,"prcpMax1h":0,"rh":55,"rhMin":35,"wind":5.4,"windMax":11.5,"gust":18.1,"sun":7.6,"snow":0}
 {"v":1,"id":"kawasaki|2026-12-05","loc":"kawasaki","date":"2026-12-05","src":"etrn","station":"47670","tavg":12.9,"tmax":17.2,"tmin":8.6,"prcp":0,"prcpMax1h":0,"rh":64,"rhMin":44,"wind":1.9,"windMax":4.8,"gust":6.8,"sun":9.2,"snow":0}
+{"v":1,"id":"kawasaki|2026-12-06","loc":"kawasaki","date":"2026-12-06","src":"etrn","station":"47670","tavg":15.3,"tmax":21.9,"tmin":11.5,"prcp":0,"prcpMax1h":0,"rh":80,"rhMin":64,"wind":3.9,"windMax":11.7,"gust":23.1,"sun":0,"snow":0}
