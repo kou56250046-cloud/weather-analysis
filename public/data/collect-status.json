@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "ranAt": "2026-12-16T18:22:44+09:00",
+  "ranAt": "2026-12-17T07:51:18+09:00",
   "event": "schedule",
-  "schedule": "0 21 * * *",
-  "runId": "49763068174",
+  "schedule": "0 16 * * *",
+  "runId": "49925061939",
   "runAttempt": "1",
-  "changedCount": 13,
+  "changedCount": 43,
   "changed": [
     "M data/collect-log.ndjson",
     " M data/fcst/atami/2026-12.ndjson",
@@ -19,62 +19,52 @@
     " M data/jma-fcst/atami/2026-12.ndjson",
     " M data/jma-fcst/kawasaki/2026-12.ndjson",
     " M data/jma-fcst/sagamihara/2026-12.ndjson",
-    " M data/jma-fcst/setagaya/2026-12.ndjson"
+    " M data/jma-fcst/setagaya/2026-12.ndjson",
+    " M data/obs/atami/2026.ndjson",
+    " M data/obs/kawasaki/2026.ndjson",
+    " M data/obs/sagamihara/2026.ndjson",
+    " M data/obs/setagaya/2026.ndjson",
+    " M public/data/coef-atami.json",
+    " M public/data/coef-kawasaki.json",
+    " M public/data/coef-sagamihara.json",
+    " M public/data/coef-setagaya.json",
+    " M public/data/forecast-atami.json",
+    " M public/data/forecast-kawasaki.json",
+    " M public/data/forecast-sagamihara.json",
+    " M public/data/forecast-setagaya.json",
+    " M public/data/history-atami.json",
+    " M public/data/history-kawasaki.json",
+    " M public/data/history-sagamihara.json",
+    " M public/data/history-setagaya.json",
+    " M public/data/hourly-atami.json",
+    " M public/data/hourly-kawasaki.json",
+    " M public/data/hourly-sagamihara.json",
+    " M public/data/hourly-setagaya.json",
+    " M public/data/leakcheck.json",
+    " M public/data/meta.json",
+    " M public/data/normals-atami.json",
+    " M public/data/normals-kawasaki.json",
+    " M public/data/normals-sagamihara.json",
+    " M public/data/normals-setagaya.json",
+    " M public/data/scores-atami.json",
+    " M public/data/scores-kawasaki.json",
+    " M public/data/scores-sagamihara.json",
+    " M public/data/scores-setagaya.json"
   ],
-  "headSha": "5e6aa3f",
+  "headSha": "3eecf48",
   "mtimes": {
-    "public/data/meta.json": "2026-12-16T09:22:34.172Z",
-    "public/data/forecast-setagaya.json": "2026-12-16T09:22:34.163Z",
-    "public/data/hourly-setagaya.json": "2026-12-16T09:22:34.171Z",
-    "data/collect-log.ndjson": "2026-12-16T09:22:44.281Z"
+    "public/data/meta.json": "2026-12-16T22:51:17.590Z",
+    "public/data/forecast-setagaya.json": "2026-12-16T22:50:52.492Z",
+    "public/data/hourly-setagaya.json": "2026-12-16T22:50:52.496Z",
+    "data/collect-log.ndjson": "2026-12-16T22:51:17.592Z"
   },
   "lastCollect": {
-    "forecast": "2026-12-16T18:22:42+09:00",
-    "jma-forecast": "2026-12-16T18:22:44+09:00",
-    "observation": "2026-12-16T16:35:21+09:00",
-    "derive": "2026-12-16T16:35:58+09:00"
+    "observation": "2026-12-17T07:50:43+09:00",
+    "derive": "2026-12-17T07:51:17+09:00",
+    "forecast": "2026-12-17T07:50:40+09:00",
+    "jma-forecast": "2026-12-17T07:50:41+09:00"
   },
   "recentLog": [
-    {
-      "v": 1,
-      "id": "forecast|2026-12-16T00:10:28+09:00",
-      "ts": "2026-12-16T00:10:28+09:00",
-      "job": "forecast",
-      "ok": true,
-      "added": 252,
-      "errors": [],
-      "durationMs": 3858
-    },
-    {
-      "v": 1,
-      "id": "jma-forecast|2026-12-16T00:10:29+09:00",
-      "ts": "2026-12-16T00:10:29+09:00",
-      "job": "jma-forecast",
-      "ok": true,
-      "added": 0,
-      "errors": [],
-      "durationMs": 1026
-    },
-    {
-      "v": 1,
-      "id": "forecast|2026-12-16T16:35:17+09:00",
-      "ts": "2026-12-16T16:35:17+09:00",
-      "job": "forecast",
-      "ok": true,
-      "added": 276,
-      "errors": [],
-      "durationMs": 3755
-    },
-    {
-      "v": 1,
-      "id": "jma-forecast|2026-12-16T16:35:18+09:00",
-      "ts": "2026-12-16T16:35:18+09:00",
-      "job": "jma-forecast",
-      "ok": true,
-      "added": 32,
-      "errors": [],
-      "durationMs": 1340
-    },
     {
       "v": 1,
       "id": "observation|2026-12-16T16:35:21+09:00",
@@ -114,6 +104,46 @@
       "added": 32,
       "errors": [],
       "durationMs": 1349
+    },
+    {
+      "v": 1,
+      "id": "forecast|2026-12-17T07:50:40+09:00",
+      "ts": "2026-12-17T07:50:40+09:00",
+      "job": "forecast",
+      "ok": true,
+      "added": 268,
+      "errors": [],
+      "durationMs": 3989
+    },
+    {
+      "v": 1,
+      "id": "jma-forecast|2026-12-17T07:50:41+09:00",
+      "ts": "2026-12-17T07:50:41+09:00",
+      "job": "jma-forecast",
+      "ok": true,
+      "added": 8,
+      "errors": [],
+      "durationMs": 1023
+    },
+    {
+      "v": 1,
+      "id": "observation|2026-12-17T07:50:43+09:00",
+      "ts": "2026-12-17T07:50:43+09:00",
+      "job": "observation",
+      "ok": true,
+      "added": 4,
+      "errors": [],
+      "durationMs": 2257
+    },
+    {
+      "v": 1,
+      "id": "derive|2026-12-17T07:51:17+09:00",
+      "ts": "2026-12-17T07:51:17+09:00",
+      "job": "derive",
+      "ok": true,
+      "added": 4,
+      "errors": [],
+      "durationMs": 33778
     }
   ]
 }
