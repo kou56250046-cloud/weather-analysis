@@ -1,0 +1,1 @@
+{"v":1,"id":"atami|gfs_seamless|2026-12-17T01:00Z|2027-01-01","loc":"atami","model":"gfs_seamless","fetched":"2026-12-17T01:00Z","target":"2027-01-01","lead":15,"tavg":8.1,"tmax":11.2,"tmin":5.4,"prcp":0,"rh":64,"wind":2.22,"sun":9.1,"code":3,"pop":0.097,"q":{"tmax":[7.5,7.7,9.4,10.75,11.5],"tmin":[0.7,1.35,2.6,3.6,4.6],"prcp":[0,0,0,0.2,0.4]},"members":31}

@@ -1,0 +1,1 @@
+{"v":1,"id":"sagamihara|gfs_seamless|2026-12-17T01:00Z|2027-01-01","loc":"sagamihara","model":"gfs_seamless","fetched":"2026-12-17T01:00Z","target":"2027-01-01","lead":15,"tavg":8.2,"tmax":11.6,"tmin":5.4,"prcp":0,"rh":52,"wind":2.3,"sun":9.05,"code":3,"pop":0.032,"q":{"tmax":[6.3,7.6,9.1,10.65,11.6],"tmin":[2.5,3,4.6,5.15,5.8],"prcp":[0,0,0,0.2,0.2]},"members":31}
