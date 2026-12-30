@@ -361,3 +361,4 @@
 {"v":1,"id":"atami|2026-12-27","loc":"atami","date":"2026-12-27","src":"etrn","station":"47668","tavg":4.8,"tmax":9.1,"tmin":1,"prcp":0,"prcpMax1h":0,"rh":56,"rhMin":32,"wind":5.9,"windMax":10.4,"gust":16,"sun":7.3,"snow":null}
 {"v":1,"id":"atami|2026-12-28","loc":"atami","date":"2026-12-28","src":"etrn","station":"47668","tavg":6.7,"tmax":10.5,"tmin":2.4,"prcp":0,"prcpMax1h":0,"rh":52,"rhMin":38,"wind":5.9,"windMax":10.8,"gust":15.6,"sun":7.4,"snow":null}
 {"v":1,"id":"atami|2026-12-29","loc":"atami","date":"2026-12-29","src":"etrn","station":"47668","tavg":9,"tmax":12,"tmin":6.9,"prcp":0,"prcpMax1h":0,"rh":52,"rhMin":44,"wind":9.3,"windMax":12.4,"gust":19.4,"sun":7.4,"snow":null}
+{"v":1,"id":"atami|2026-12-30","loc":"atami","date":"2026-12-30","src":"etrn","station":"47668","tavg":7.6,"tmax":11,"tmin":4.6,"prcp":0,"prcpMax1h":0,"rh":60,"rhMin":49,"wind":1.8,"windMax":6.7,"gust":9.9,"sun":6.2,"snow":null}
