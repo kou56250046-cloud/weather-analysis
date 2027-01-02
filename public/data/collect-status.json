@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "ranAt": "2027-01-02T06:55:15+09:00",
+  "ranAt": "2027-01-02T10:45:32+09:00",
   "event": "schedule",
-  "schedule": "0 16 * * *",
-  "runId": "53205368277",
+  "schedule": "0 21 * * *",
+  "runId": "53231358846",
   "runAttempt": "1",
-  "changedCount": 43,
+  "changedCount": 9,
   "changed": [
     "M data/collect-log.ndjson",
     " M data/fcst/atami/2027-01.ndjson",
@@ -15,76 +15,22 @@
     " M data/hourly/atami.json",
     " M data/hourly/kawasaki.json",
     " M data/hourly/sagamihara.json",
-    " M data/hourly/setagaya.json",
-    " M data/jma-fcst/atami/2027-01.ndjson",
-    " M data/jma-fcst/kawasaki/2027-01.ndjson",
-    " M data/jma-fcst/sagamihara/2027-01.ndjson",
-    " M data/jma-fcst/setagaya/2027-01.ndjson",
-    " M public/data/coef-atami.json",
-    " M public/data/coef-kawasaki.json",
-    " M public/data/coef-sagamihara.json",
-    " M public/data/coef-setagaya.json",
-    " M public/data/forecast-atami.json",
-    " M public/data/forecast-kawasaki.json",
-    " M public/data/forecast-sagamihara.json",
-    " M public/data/forecast-setagaya.json",
-    " M public/data/history-atami.json",
-    " M public/data/history-kawasaki.json",
-    " M public/data/history-sagamihara.json",
-    " M public/data/history-setagaya.json",
-    " M public/data/hourly-atami.json",
-    " M public/data/hourly-kawasaki.json",
-    " M public/data/hourly-sagamihara.json",
-    " M public/data/hourly-setagaya.json",
-    " M public/data/leakcheck.json",
-    " M public/data/meta.json",
-    " M public/data/normals-atami.json",
-    " M public/data/normals-kawasaki.json",
-    " M public/data/normals-sagamihara.json",
-    " M public/data/normals-setagaya.json",
-    " M public/data/scores-atami.json",
-    " M public/data/scores-kawasaki.json",
-    " M public/data/scores-sagamihara.json",
-    " M public/data/scores-setagaya.json",
-    "?? data/obs/atami/2027.ndjson",
-    "?? data/obs/kawasaki/2027.ndjson",
-    "?? data/obs/sagamihara/2027.ndjson",
-    "?? data/obs/setagaya/2027.ndjson"
+    " M data/hourly/setagaya.json"
   ],
-  "headSha": "0a16e06",
+  "headSha": "e0ef38a",
   "mtimes": {
-    "public/data/meta.json": "2027-01-01T21:55:14.435Z",
-    "public/data/forecast-setagaya.json": "2027-01-01T21:54:39.807Z",
-    "public/data/hourly-setagaya.json": "2027-01-01T21:54:39.818Z",
-    "data/collect-log.ndjson": "2027-01-01T21:55:14.438Z"
+    "public/data/meta.json": "2027-01-02T01:45:26.746Z",
+    "public/data/forecast-setagaya.json": "2027-01-02T01:45:26.737Z",
+    "public/data/hourly-setagaya.json": "2027-01-02T01:45:26.746Z",
+    "data/collect-log.ndjson": "2027-01-02T01:45:32.182Z"
   },
   "lastCollect": {
+    "forecast": "2027-01-02T10:45:31+09:00",
+    "jma-forecast": "2027-01-02T10:45:32+09:00",
     "observation": "2027-01-02T06:54:27+09:00",
-    "derive": "2027-01-02T06:55:14+09:00",
-    "forecast": "2027-01-02T06:54:24+09:00",
-    "jma-forecast": "2027-01-02T06:54:25+09:00"
+    "derive": "2027-01-02T06:55:14+09:00"
   },
   "recentLog": [
-    {
-      "v": 1,
-      "id": "observation|2027-01-01T06:40:09+09:00",
-      "ts": "2027-01-01T06:40:09+09:00",
-      "job": "observation",
-      "ok": true,
-      "added": 4,
-      "errors": [],
-      "durationMs": 2572
-    },
-    {
-      "v": 1,
-      "id": "derive|2027-01-01T06:40:46+09:00",
-      "ts": "2027-01-01T06:40:46+09:00",
-      "job": "derive",
-      "ok": true,
-      "added": 4,
-      "errors": [],
-      "durationMs": 36782
-    },
     {
       "v": 1,
       "id": "forecast|2027-01-01T10:44:55+09:00",
@@ -144,6 +90,26 @@
       "added": 4,
       "errors": [],
       "durationMs": 46388
+    },
+    {
+      "v": 1,
+      "id": "forecast|2027-01-02T10:45:31+09:00",
+      "ts": "2027-01-02T10:45:31+09:00",
+      "job": "forecast",
+      "ok": true,
+      "added": 264,
+      "errors": [],
+      "durationMs": 3543
+    },
+    {
+      "v": 1,
+      "id": "jma-forecast|2027-01-02T10:45:32+09:00",
+      "ts": "2027-01-02T10:45:32+09:00",
+      "job": "jma-forecast",
+      "ok": true,
+      "added": 0,
+      "errors": [],
+      "durationMs": 1044
     }
   ]
 }
